@@ -96,3 +96,19 @@ If a notebook was edited while the kernel was already running, restart the kerne
 - `myenv/` is ignored by git
 - Some provider/model combinations may return less reliable structured output on free tiers
 - For structured workflows, rerunning from a clean kernel gives the most predictable results
+
+
+
+## Persistance Benefits
+# Short Term Memory
+# Fault Tolerance
+# Human In the Loop
+# Time Travel
+
+Thread_ID
+Checkpoint Id 
+workflow get State
+workflow get State History
+workflow update state 
+
+
